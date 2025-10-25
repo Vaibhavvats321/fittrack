@@ -1,0 +1,8 @@
+client -
+npm create vite@latest client -- --template react
+
+npm i styled-components @mui/material @mui/lab @mui/icons-material framer-motion axios react-router-dom react-redux redux-persist @reduxjs/toolkit dayjs @mui/x-charts @mui/x-date-pickers
+
+server -
+npm init
+npm i bcrypt cors dotenv express jsonwebtoken mongoose nodemon
